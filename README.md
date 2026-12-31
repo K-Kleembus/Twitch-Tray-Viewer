@@ -12,6 +12,6 @@ Watches your Twitch channels from the Windows tray. Opens streams when they go l
 
 Settings, logs, points data and the Twitch login stay on your PC, in `%APPDATA%\Kleembus\Twitch Tray Viewer`.
 
-Tray Viewer asks once whether it may send anonymous logs. Only after a Yes, once a day: its version, how many channel points came in, which ads played and whether points went on during them, whether you were subscribed, and errors. Never who you are or who you watch. You can switch it off under Settings, Window.
+Tray Viewer asks once whether it may send anonymous logs. Only after a Yes, once a day: a random string that is replaced every 90 days, its version and the one before an update, how many channel points came in, which ads played and whether points went on during them, whether you were subscribed, and errors. Never who you are or who you watch. You can switch it off under Settings, Window.
 
 Not affiliated with Twitch.
